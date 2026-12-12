@@ -1,0 +1,95 @@
+=== 1. patrol: use of W per algorithm ===
+BFS     plan=RRRRRRRRLLLUDRRRRRR  W=0  cost=19.0  expanded=116
+DFS     plan=RRRRRRRRLLLUDRRRRRR  W=0  cost=19.0  expanded=19
+UCS     plan=RRRRRRRRLLLUDRRRRRR  W=0  cost=19.0  expanded=123
+Greedy  plan=RRRRRRRRLLLUDRRRRRR  W=0  cost=19.0  expanded=41
+A*      plan=RRRRRRRRLLLUDRRRRRR  W=0  cost=19.0  expanded=69
+
+=== 1b. patrol without W (wrapper filters W; engine untouched) ===
+bfs     RRRRRRRRLLLUDRRRRRR
+dfs     RRRRRRRRLLLUDRRRRRR
+ucs     RRRRRRRRLLLUDRRRRRR
+greedy  RRRRRRRRLLLUDRRRRRR
+astar   RRRRRRRRLLLUDRRRRRR
+
+=== 2. costs: BFS vs UCS ===
+BFS  steps=9 cost=25.0 expanded=22 plan=RRRRRRRRR
+UCS  steps=15 cost=15.0 expanded=32 plan=RLUURRRRRRRRRDD
+A*   steps=15 cost=15.0 expanded=15 plan=RLUURRRRRRRRRDD
+############
+#..........#
+#.########.#
+#SF>~~~~>>C#
+############
+
+############
+#^>>>>>>>>>#
+#^########v#
+#SF.~~~~..C#
+############
+
+=== 3. discount map: does optimal plan take D? ===
+UCS    cost=14.0 steps=14 takes_D=True plan=DDRRRRRRRLUURR
+A*     cost=14.0 steps=14 takes_D=True plan=DDRRRRRRRLUURR
+Greedy cost=14.0 steps=14 takes_D=True plan=DDRRRRRRRLUURR
+BFS    cost=14.0 steps=14 takes_D=True plan=DDRRRRRRRLUURR
+same map with D tile replaced by floor: UCS cost=15.0 plan=DDRRRRRRRLUURR
+classic A* takes D: True  cost 80.5
+classic with D replaced by floor: A* cost=83.0
+
+=== 4. portals in classic: portal entries used in the plans ===
+UCS    portal uses=0 steps=70 cost=80.5 W=0 poison_steps=5
+A*     portal uses=0 steps=70 cost=80.5 W=2 poison_steps=5
+Greedy portal uses=0 steps=70 cost=80.5 W=2 poison_steps=5
+BFS    portal uses=0 steps=68 cost=94.5 W=0 poison_steps=5
+DFS    portal uses=14 steps=3270 cost=4294.5 W=86 poison_steps=418
+A* plan: UURLUURRRRUUUULLRRUUUULLRRDDRRDDRRRRRRDDDDDDRRDDRRLLUUUWWUUUUURRRRUUUU
+
+=== 5. weighted A* (h*alpha), analysis only ===
+heuristic  alpha=1.0  expanded=18      cost=18.0
+heuristic  alpha=1.5  expanded=18      cost=18.0
+heuristic  alpha=2.0  expanded=18      cost=18.0
+heuristic  alpha=3.0  expanded=18      cost=18.0
+heuristic  alpha=5.0  expanded=18      cost=18.0
+classic    alpha=1.0  expanded=2089    cost=80.5
+classic    alpha=1.5  expanded=250     cost=80.5
+classic    alpha=2.0  expanded=141     cost=80.5
+classic    alpha=3.0  expanded=127     cost=80.5
+classic    alpha=5.0  expanded=124     cost=80.5
+patrol     alpha=1.0  expanded=69      cost=19.0
+patrol     alpha=1.5  expanded=65      cost=19.0
+patrol     alpha=2.0  expanded=59      cost=19.0
+patrol     alpha=3.0  expanded=50      cost=19.0
+patrol     alpha=5.0  expanded=44      cost=19.0
+poison     alpha=1.0  expanded=35      cost=23.0
+poison     alpha=1.5  expanded=25      cost=25.0
+poison     alpha=2.0  expanded=17      cost=25.0
+poison     alpha=3.0  expanded=13      cost=25.0
+poison     alpha=5.0  expanded=13      cost=25.0
+
+=== 6. tie-breaking: UCS FIFO vs LIFO (analysis only) ===
+warmup     FIFO exp=21    LIFO exp=23    same_plan=True
+room       FIFO exp=66    LIFO exp=67    same_plan=False
+   FIFO: RRRDDRRRDD 
+   LIFO: RRDRDRRDRD
+heuristic  FIFO exp=167   LIFO exp=162   same_plan=False
+   FIFO: RDDDDRRDRRRRRRRRRU 
+   LIFO: DDDDRRRDRRRRRRRRUR
+fruits     FIFO exp=188   LIFO exp=188   same_plan=True
+poison     FIFO exp=80    LIFO exp=81    same_plan=True
+patrol     FIFO exp=123   LIFO exp=130   same_plan=False
+   FIFO: RRRRRRRRLLLUDRRRRRR 
+   LIFO: RRRRRUWWWWWWDRRRRRR
+discount   FIFO exp=176   LIFO exp=167   same_plan=True
+
+=== 7. state-space size bound per map: cells x 2^p x 2^f x period x 6 x 6 x 2 ===
+warmup     cells=17   pellets=1 fruits=0 period=1   discount=False grid_bound=45   upper_bound_states=204
+room       cells=35   pellets=1 fruits=0 period=1   discount=False grid_bound=63   upper_bound_states=420
+costs      cells=22   pellets=1 fruits=0 period=1   discount=False grid_bound=60   upper_bound_states=264
+heuristic  cells=91   pellets=1 fruits=0 period=1   discount=False grid_bound=135  upper_bound_states=1092
+patrol     cells=13   pellets=1 fruits=0 period=16  discount=False grid_bound=56   upper_bound_states=2496
+fruits     cells=24   pellets=2 fruits=2 period=1   discount=False grid_bound=56   upper_bound_states=2304
+poison     cells=31   pellets=1 fruits=0 period=1   discount=False grid_bound=80   upper_bound_states=372
+discount   cells=21   pellets=1 fruits=1 period=1   discount=True grid_bound=55   upper_bound_states=6048
+nosol      cells=18   pellets=2 fruits=1 period=1   discount=False grid_bound=44   upper_bound_states=864
+classic    cells=154  pellets=4 fruits=3 period=8   discount=True grid_bound=315  upper_bound_states=11354112

@@ -1,0 +1,25 @@
+plan: RDDDDRRRRRRRRRRR
+step act      pos step_cost      g      h  h-drop
+   1   R   (2, 1)       1.0    1.0   17.0     1.0
+   2   D   (2, 2)       1.0    2.0   16.0     1.0
+   3   D   (2, 3)       1.0    3.0   15.0     1.0
+   4   D   (2, 4)       1.0    4.0   14.0     1.0
+   5   D   (2, 5)       1.0    5.0   13.0     1.0
+   6   R   (3, 5)       1.0    6.0   12.0     1.0
+   7   R   (4, 5)       1.0    7.0   11.0     1.0
+   8   R   (5, 5)       5.0   12.0   10.0     1.0
+   9   R   (6, 5)       5.0   17.0    9.0     1.0
+  10   R   (7, 5)       5.0   22.0    8.0     1.0
+  11   R   (8, 5)       5.0   27.0    7.0     1.0
+  12   R   (9, 5)       5.0   32.0    4.0     3.0
+  13   R  (10, 5)       1.0   33.0    3.0     1.0
+  14   R  (11, 5)       1.0   34.0    2.0     1.0
+  15   R  (12, 5)       1.0   35.0    1.0     1.0
+  16   R  (13, 5)       1.0   36.0    0.0     1.0
+--- tie check at the first decision where Greedy entered a slow tile
+state (4, 5) entered slow tile with action R
+   option R: -> (5, 5)  step_cost=5.0  h=10.0
+   option U: -> (4, 4)  step_cost=1.0  h=12.0
+   option D: -> (4, 6)  step_cost=1.0  h=10.0
+   option L: -> (3, 5)  step_cost=1.0  h=12.0
+   option W: -> (4, 5)  step_cost=1.0  h=11.0

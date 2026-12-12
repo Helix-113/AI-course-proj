@@ -1,0 +1,16 @@
+seed size    targets algo    result                    cost  expanded      ms
+0    12x10   7       UCS     Solved                    28.5     30055     721
+0    12x10   7       A*      Solved                    28.5        25       4
+0    12x10   7       Greedy  Solved                    42.5        25       4
+1    15x12   10      UCS     Node limit reached         0.0    400001   10846
+1    15x12   10      A*      Solved                    59.2     10492     414
+1    15x12   10      Greedy  Solved                    77.0       801      40
+2    15x12   12      UCS     Node limit reached         0.0    400001   11190
+2    15x12   12      A*      Solved                    51.0       449     139
+2    15x12   12      Greedy  Solved                    85.0      1402     211
+3    18x14   14      UCS     Node limit reached         0.0    400001   11286
+3    18x14   14      A*      Solved                    80.0    157066    6833
+3    18x14   14      Greedy  Solved                   142.0     41095    1771
+4    18x14   16      UCS     Node limit reached         0.0    400001   11190
+4    18x14   16      A*      Node limit reached         0.0    400001   20740
+4    18x14   16      Greedy  Solved                   159.0     62147    2360

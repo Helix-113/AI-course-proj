@@ -1,0 +1,12 @@
+== config: 300 12345
+exact tour limit = 12
+{'maps': 300, 'skipped': 0, 'solvable': 248, 'unsolvable': 52, 'h_viol': 0, 'algo_viol': 0}
+== config: 400 777
+exact tour limit = 12
+{'maps': 400, 'skipped': 0, 'solvable': 354, 'unsolvable': 46, 'h_viol': 0, 'algo_viol': 0}
+== config: 300 4242 0
+exact tour limit = 0
+{'maps': 300, 'skipped': 0, 'solvable': 255, 'unsolvable': 45, 'h_viol': 0, 'algo_viol': 0}
+== config: 300 99 2
+exact tour limit = 2
+{'maps': 300, 'skipped': 0, 'solvable': 253, 'unsolvable': 47, 'h_viol': 0, 'algo_viol': 0}

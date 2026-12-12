@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# مدل‌ها و ایندکس‌ها
+*.h5
+*.pth
+*.pt
+*.onnx
+*.ckpt
+*.pkl
+*.joblib
+*.bin
+*.safetensors
+*.faiss
+*.index
+indexes/
+models/
+embeddings/
+vector_store/
+
+# دیتاست
+data/
+datasets/
+*.csv
+*.jsonl
+*.parquet
+
+# لاگ
+*.log
+logs/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.key
+*.pem

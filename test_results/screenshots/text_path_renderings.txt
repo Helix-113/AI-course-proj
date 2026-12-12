@@ -1,0 +1,471 @@
+TEXT renderings generated from the real plans. They are NOT screenshots of the pygame GUI.
+Legend: ^ v < > = arrow of the action that first entered a floor cell; other symbols are the original map.
+
+##### warmup: Warm-up
+
+[BFS] steps=8 cost=8.0 expanded=18 W=0
+plan: RRRDDRRR
+#########
+#S>>>...#
+#.##v##.#
+#...F>>C#
+#########
+
+[DFS] steps=14 cost=14.0 expanded=14 W=0
+plan: RRRRRRDDLLLRRR
+#########
+#S>>>>>>#
+#.##.##v#
+#...F<<C#
+#########
+
+[UCS] steps=8 cost=8.0 expanded=21 W=0
+plan: RRRDDRRR
+#########
+#S>>>...#
+#.##v##.#
+#...F>>C#
+#########
+
+[Greedy] steps=8 cost=8.0 expanded=8 W=0
+plan: RRRDDRRR
+#########
+#S>>>...#
+#.##v##.#
+#...F>>C#
+#########
+
+[A*] steps=8 cost=8.0 expanded=8 W=0
+plan: RRRDDRRR
+#########
+#S>>>...#
+#.##v##.#
+#...F>>C#
+#########
+
+
+##### room: Open Room
+
+[BFS] steps=10 cost=10.0 expanded=58 W=0
+plan: RRRDDRRRDD
+#########
+#S>>>...#
+#...v...#
+#...F>>>#
+#......v#
+#......C#
+#########
+
+[DFS] steps=44 cost=44.0 expanded=44 W=0
+plan: RRRRRRDDDDLUUULDDDLUURRRUULDLULDLULDDRDRRRRD
+#########
+#S>>>>>>#
+#.v<v<^v#
+#.v>Fv^v#
+#..v^v^v#
+#...<v<C#
+#########
+
+[UCS] steps=10 cost=10.0 expanded=66 W=0
+plan: RRRDDRRRDD
+#########
+#S>>>...#
+#...v...#
+#...F>>>#
+#......v#
+#......C#
+#########
+
+[Greedy] steps=10 cost=10.0 expanded=10 W=0
+plan: RRRDDRRRDD
+#########
+#S>>>...#
+#...v...#
+#...F>>>#
+#......v#
+#......C#
+#########
+
+[A*] steps=10 cost=10.0 expanded=10 W=0
+plan: RRRDDRRRDD
+#########
+#S>>>...#
+#...v...#
+#...F>>>#
+#......v#
+#......C#
+#########
+
+
+##### costs: Slow Zones
+
+[BFS] steps=9 cost=25.0 expanded=22 W=0
+plan: RRRRRRRRR
+############
+#..........#
+#.########.#
+#SF>~~~~>>C#
+############
+
+[DFS] steps=9 cost=25.0 expanded=9 W=0
+plan: RRRRRRRRR
+############
+#..........#
+#.########.#
+#SF>~~~~>>C#
+############
+
+[UCS] steps=15 cost=15.0 expanded=32 W=0
+plan: RLUURRRRRRRRRDD
+############
+#^>>>>>>>>>#
+#^########v#
+#SF.~~~~..C#
+############
+
+[Greedy] steps=15 cost=15.0 expanded=15 W=0
+plan: RLUURRRRRRRRRDD
+############
+#^>>>>>>>>>#
+#^########v#
+#SF.~~~~..C#
+############
+
+[A*] steps=15 cost=15.0 expanded=15 W=0
+plan: RLUURRRRRRRRRDD
+############
+#^>>>>>>>>>#
+#^########v#
+#SF.~~~~..C#
+############
+
+
+##### heuristic: Heuristic Power
+
+[BFS] steps=16 cost=36.0 expanded=149 W=0
+plan: RDDDDRRRRRRRRRRR
+###############
+#S>...........#
+#.v...........#
+#.v..~~~~~....#
+#.v..~~~~~....#
+#.F>>~~~~~>>>C#
+#.............#
+#.............#
+###############
+
+[DFS] steps=92 cost=172.0 expanded=92 W=0
+plan: RRRRRRRRRRRRDDDDDDLUUUUULDDDDDLUUUUULDDDDDLUUUUULDDDDDLUUUUULDDDDDLUUUUULDDDDDLUURRRRRRRRRRR
+###############
+#S>>>>>>>>>>>>#
+#..<^<^<^<^<^v#
+#..v^~~~~~^v^v#
+#..v^~~~~~^v^v#
+#.Fv^~~~~~^v^C#
+#.^v^v^v^v^v^v#
+#.<v<v<v<v<v<v#
+###############
+
+[UCS] steps=18 cost=18.0 expanded=167 W=0
+plan: RDDDDRRDRRRRRRRRRU
+###############
+#S>...........#
+#.v...........#
+#.v..~~~~~....#
+#.v..~~~~~....#
+#.F>>~~~~~...C#
+#...v>>>>>>>>>#
+#.............#
+###############
+
+[Greedy] steps=16 cost=36.0 expanded=16 W=0
+plan: RDDDDRRRRRRRRRRR
+###############
+#S>...........#
+#.v...........#
+#.v..~~~~~....#
+#.v..~~~~~....#
+#.F>>~~~~~>>>C#
+#.............#
+#.............#
+###############
+
+[A*] steps=18 cost=18.0 expanded=18 W=0
+plan: RDDDDRRDRRRRRRRRRU
+###############
+#S>...........#
+#.v...........#
+#.v..~~~~~....#
+#.v..~~~~~....#
+#.F>>~~~~~...C#
+#...v>>>>>>>>>#
+#.............#
+###############
+
+
+##### patrol: Hide in the Alcove
+
+[BFS] steps=19 cost=19.0 expanded=116 W=0
+plan: RRRRRRRRLLLUDRRRRRR
+##############
+######^#######
+#S>>>>>>>>>FC#
+##############
+
+[DFS] steps=19 cost=19.0 expanded=19 W=0
+plan: RRRRRRRRLLLUDRRRRRR
+##############
+######^#######
+#S>>>>>>>>>FC#
+##############
+
+[UCS] steps=19 cost=19.0 expanded=123 W=0
+plan: RRRRRRRRLLLUDRRRRRR
+##############
+######^#######
+#S>>>>>>>>>FC#
+##############
+
+[Greedy] steps=19 cost=19.0 expanded=41 W=0
+plan: RRRRRRRRLLLUDRRRRRR
+##############
+######^#######
+#S>>>>>>>>>FC#
+##############
+
+[A*] steps=19 cost=19.0 expanded=69 W=0
+plan: RRRRRRRRLLLUDRRRRRR
+##############
+######^#######
+#S>>>>>>>>>FC#
+##############
+
+
+##### fruits: Fruit Order
+
+[BFS] steps=19 cost=23.0 expanded=172 W=0
+plan: RRRRLLRRRRRRLLRRRRR
+##############
+#S>R>F>R>F>>C#
+#............#
+##############
+
+[DFS] steps=45 cost=50.0 expanded=45 W=0
+plan: RRRRRRRRRRRDLLLLULRRRRRDLLLLLLULDLULRRRRRRRRR
+##############
+#S>R>F>R>F>>C#
+#...<v<<<<<<v#
+##############
+
+[UCS] steps=19 cost=23.0 expanded=188 W=0
+plan: RRRRLLRRRRRRLLRRRRR
+##############
+#S>R>F>R>F>>C#
+#............#
+##############
+
+[Greedy] steps=19 cost=23.0 expanded=23 W=0
+plan: RRRRLLRRRRRRLLRRRRR
+##############
+#S>R>F>R>F>>C#
+#............#
+##############
+
+[A*] steps=19 cost=23.0 expanded=41 W=0
+plan: RRRRLLRRRRRRLLRRRRR
+##############
+#S>R>F>R>F>>C#
+#............#
+##############
+
+
+##### poison: Poison Swamp
+
+[BFS] steps=13 cost=25.0 expanded=68 W=0
+plan: RRRRRRRRRRRRR
+################
+#S>F>>XX>>>>>>C#
+#.#######A####.#
+#.....~~.......#
+################
+
+[DFS] steps=13 cost=25.0 expanded=13 W=0
+plan: RRRRRRRRRRRRR
+################
+#S>F>>XX>>>>>>C#
+#.#######A####.#
+#.....~~.......#
+################
+
+[UCS] steps=15 cost=23.0 expanded=80 W=0
+plan: RRRRRRRRDURRRRR
+################
+#S>F>>XX>>>>>>C#
+#.#######A####.#
+#.....~~.......#
+################
+
+[Greedy] steps=13 cost=25.0 expanded=13 W=0
+plan: RRRRRRRRRRRRR
+################
+#S>F>>XX>>>>>>C#
+#.#######A####.#
+#.....~~.......#
+################
+
+[A*] steps=15 cost=23.0 expanded=35 W=0
+plan: RRRRRRRRDURRRRR
+################
+#S>F>>XX>>>>>>C#
+#.#######A####.#
+#.....~~.......#
+################
+
+
+##### discount: Discount Effects
+
+[BFS] steps=14 cost=14.0 expanded=208 W=0
+plan: DDRRRRRRRLUURR
+###########
+#S..X..D>C#
+#v#.###^###
+#F>>>A>>R.#
+###########
+
+[DFS] steps=40 cost=58.5 expanded=59 W=0
+plan: RRRRRRRRLRLLDDLLLLUURLDULLDDRRRRRRRLUURR
+###########
+#S>>X>>D>C#
+#v#^###v###
+#F><<A<vR.#
+###########
+
+[UCS] steps=14 cost=14.0 expanded=176 W=0
+plan: DDRRRRRRRLUURR
+###########
+#S..X..D>C#
+#v#.###^###
+#F>>>A>>R.#
+###########
+
+[Greedy] steps=14 cost=14.0 expanded=14 W=0
+plan: DDRRRRRRRLUURR
+###########
+#S..X..D>C#
+#v#.###^###
+#F>>>A>>R.#
+###########
+
+[A*] steps=14 cost=14.0 expanded=18 W=0
+plan: DDRRRRRRRLUURR
+###########
+#S..X..D>C#
+#v#.###^###
+#F>>>A>>R.#
+###########
+
+
+##### nosol: Impossible
+
+[BFS] No plan found (expanded 68)
+
+[DFS] No plan found (expanded 68)
+
+[UCS] No plan found (expanded 68)
+
+[Greedy] No plan found (expanded 68)
+
+[A*] No plan found (expanded 68)
+
+
+##### classic: Classic Maze
+
+[BFS] steps=68 cost=94.5 expanded=161079 W=0
+plan: UURRRRUUUUUULLRRUUUULLRRDDRRDDRRRRRRDDDDDDRRDDRRLLUUUUUURLUURRRRUUUU
+#####################
+#..F<^....#........C#
+#.###^###.#.###.###^#
+#....^>X.....X.....F#
+#.###^#v#####.#.###^#
+#..R<^#v>>R>>>#^>R>>#
+#####^#.HHHHHv#^#####
+P....^#.HHHHHv#^>...P
+#####^#.HHHHHv#^#####
+#....A#......v#D....#
+#.###~#.#####v#^###.#
+#^F~~~.......v>>~...#
+#^###.###.#.###v###.#
+#S........#....v>F..#
+#####################
+
+[DFS] steps=3270 cost=4294.5 expanded=4038 W=86
+plan: RRRRRRRRUURRRRRRRRRRUUDUDUDULLRLRLRLLLRRRRDUDUDUDULLRLRLRLLLRLRLRLUURRRRRRRRRRUUUURRRRRRRRRRRRRRUUDUDUDULLRLRLRLLLRLRLRLDDRRRRDDUUDUDDLLRRLRLLLLRRLRLLDDRRRRRRRRRRUUUURRRRRRRRRRRRRWRUUDUDUDULLRLRLRLLLRLRLRLDDRRRRDDUUDUDDLLRRLLLLUURRRWLWLRRWLLWLUWDRLDDUULWLRRRLLLRRRLLLRRRLLLRRUULLRLRLRLLLRLRLRLDDRLRLRLRWRRRUULLRLRLRLLLRLRLRLDDUDRRRLRRDDDDRRRRRRRRRRUUUURRRRRRLLRRRLLLUUDUDUDULLRLRLRLLLRLRLRLDWURRRRDUDUDUDDRLRLRLLLRRRLLLRRRLLLRRRLLLRRRLWLLRRRLLLDDRRRRRRUDUDUDUWDUDUDUDDDUDUDUDDDUDUDUDDDRRRRRRUUDUDUDULLRLRLRLLLRLRLRLUURRRRRRRRRRUUUURLRLRLRWLUWULLRRRRRRDUDUDUDDRRRRRRRRRRUUDUDUDULLRLRLRLLLRLRLRLDDRRRRDDUUDUDDLLRRLRLLLLRRLRLWRRRUUUUDUDUDULLRLRLRLLLRLRLRLDDRRRRLLRLWLRLWLRWLUDDDUUUWDRLDDRLDDRRRRRRRRRRUUUURRRRRRRRRRRLLLRRRLLLRRRLDDDDRRRRRRRRRRUUUURRRRRRRRRRRLLWLRRRLLLRRUULLRLRLRLLLRLRLRLDDRLRLRRDDUDUDUDUDUDDDUDUDUDDDUDUDUDDDRRRRRRUUDUDUDULLRLRLRLLLRLRLRLUURRRRRRRRRRUUUURRRRRRUWURRLLDDLRUUDDLLUUDUDUDULLRLRLRLLLRLRLRLDWURLDDRRRRRRLLRLRWRLLLLRRRLLWLRRRLLLRRLWLDDRRRRRRUURRRRRRUUDUDUDULLRLRLRLLLRLRLRLDDRRRRDDUUDUDDLLRRLRLLLLRRLRLLUURRRWRUUDUDUDULLRLRLRLLLRLRLRLDDRRRRDDUUDUDDLLRRLRLLLLRRLRLLUULLRRRRLWLUWDRLLLRRRLUWDLLRRRLLLRRRLDDDDRRRRRRRRRRUUUURRRRRRRLRLRLRRRRUULLRLRLRLLLRLRLRLDWURRLLDDRLRRRLDDUDUDUDUDUDDDUDUDUDDDUDUDUDDDRRRRRRUUDUDUDULLRLRLRLLLRLRLRLUURRRRRRRRRRUUUURRRRRRLLRRRLLLUUDUDUDULLRLRLRLLLRLRLRLDWURRRRDUDUDUDDRLRRLLLWLRRRLLLRRRLLWLRRRLLLRRRLLLDDRRRRRRDDUUUDDDDDUUDDDDRRRRRRUUDUDUDULLRLRLRLLLRLRLRLUURRRRRRRRRRUUUURLRLRWLRLRRDDRRRRRLRLLLLRRLRLLLUDRLRLUWDRRRLLLDDUURLDDDDRRRLLLRRRRWLLLRRRLLLLUUUDDDDDRRRRRRRRRRRRDDUUDUDDLLRRUUUUDUDUDULLRLRLRLLLRLRLRLDDRRRRLLRRDUDWUUUDUDUDULLRLRLRLLLRLRLRLDDRRRRLLRRDUDDLRUDLRLLLRRLLRLLUUDDUURRLWLDDRLRRLLLLRLRRLLLLRLRRLLUURRRRLLRLRRWLLRLRLRLUUUUUUUURRRRRRUUDUDUDULLRLRLRLLLRLRLRLDDRRRRDDUUDUDDLLRRUUUUDUDUDULLRLRLRLLLRLRLRLDDRRRRLLRRDUDWUUUDUDUDULLRLRLRLLLRLRLRLDDRRRRLLRRDUDDLRUDLRLLLRRLLRLWRRRLLLLUURLDDUURWLDDUURLLLRRRLLLRRRLLLRRRLLLRRUULLRLRLRLLLRLRLRLDDRLRLRLRWRRRRLLLRRRLLLRRRLLLRRRLDDDDRRRRRRRRRRUUUURRRRRRUURRLLDDLRRLRLLLUUDUDUDULLRLRLRLLLRLRLRLDWURRRRDUDUDUDDRLRLRLLLRRRLLLRRRLLLRRRLLLRRRLWLLRRRLLLRRLLDDRRRRRRUDUDUDUWDUDUDUDDDUDUDUDDDUDUDUDDDRRRRRRUUDUDUDULLRLRLRLLLRLRLRLUWDRRRRDUDUDUDDDUDUDUDDLRLRLRLLLRLRLRLLUURRRLRLRLRWRDUDDUUDDLRLLRRLLLRLLRRLLUURRRLLWLRLRWLUWURRLLDDDDUWUDDLLRRLLRLLLRRLLRLUURRRLRWLRLRLRLLLRLRLRLDDRRLLUWULLRRRLLLDDUURLDDLLRRUDLLLLRRRLLLUURLUUUUUUUURLRLRLRWLLLRRRLUWULLRRRLLLLLRRRLLLDDRRRLRLRLRWLRLLLRRLLRLUURRLLDWDDDRRRRUURRRRRRRRRRRRRRUUDUDUDULLRLRLRLLLRLRLRLDDRRRRDDUUDUDDLLRRLRLLLWRRRUUUUDUDUDULLRLRLRLLLRLRLRLDDRRRRLLRRLWLWLLRRWLWLUWDRLLWLRRRLUDUWDLLRRRLLLRRUULLRLRLRLLLRLRLRLDDRLRLRRRRLWLRRRLDDDDRRRRRRRRRRUUUURRRRRRRLRLRRRRUULLRLRLRLLLRLRLRLDWWDRRDDUDUDUDUDUDDDUDUDUDDWUUUUDUDUDLLRLRLRLLLRLRLRLLLRLRLRLUURRRRUDLLRLRLRLUUDUDUDULLRLRLRLLLRLRLRLDWURRRRDUDUDUDDRRLLRLLLRRRLLWLRRLWLRRRLLLDDRRRRRLRLLLLRRLRLLLUDRLRLDDUDUDUDDDRRRLLLRRRRWLLLRRRLLLLUUUDDDDDRRRRRRRRRRRRUUDUDUDULLRLRLRLLLRLRLRLUURRRRRRRRRRUUUURRDDDDDDRWLDDRRRRRRRRRRRRUUDUDUDULLRLRLRLLLRLRLRLUURRRRRRRRRRUUUURLLLRRUURLLLRRLLRLLLRRLLRLDDRRRLRLLWRRLRLLLUURLDDDDRRRRDDDDUUUDDDDWUUUDDUDLLRRDDRLDURRRRRRRRRRRRRRDUDUDDUDLRLRLLRLLRLRLLRLUDUDUURRRWRDDUUDUDDLLRRLRLLLLRRLRLLUURLUWWDLLUUUUDDDWDUWDLLDDRRRRLLRLRWLRLRLRLLLRLRLRLUWUDWUDWULLDDUURLDDLLRRUDLLLLRRRLLLUWURRUDRRDDUDUUDDLLRLRRLLLLRLRRLLLLRLRRLLLLRLRRLLUURRRRUUUUUUUURRRRRRRRRRRRRRUU
+#####################
+#<<F<<<<<^#<<<<<<<<C#
+#v###v###^#v###v###^#
+#v><<^>X>>>>>X>>>>>F#
+#v###^#v#####^#^###v#
+#v>R>^#v>>R>>>#<<R<v#
+#####^#vHHHHHv#v#####
+P>>>>>#vHHHHHv#^>>>>P
+#####^#vHHHHHv#^#####
+#..<<A#v>>>>.v#D<<<^#
+#.###~#v#####v#v###^#
+#^F~~~>v>^>>>>>>~>>>#
+#^###^###^#^###^###v#
+#S>>>>>>>>#<<<<<<F<v#
+#####################
+
+[UCS] steps=70 cost=80.5 expanded=152892 W=0
+plan: UURLUURRRRUUUULLRRUUUULLRRDDRRDDRRRRRRDDDDDDRRDDRRLLUUUURLUUUURRRRUUUU
+#####################
+#..F<^....#........C#
+#.###^###.#.###.###^#
+#....^>X.....X.....F#
+#.###^#v#####.#.###^#
+#..R<^#v>>R>>>#^>R>>#
+#####^#.HHHHHv#^#####
+P....^#.HHHHHv#^....P
+#####^#.HHHHHv#^#####
+#^>>>A#......v#D>...#
+#^###~#.#####v#^###.#
+#^F~~~.......v>>~...#
+#^###.###.#.###v###.#
+#S........#....v>F..#
+#####################
+
+[Greedy] steps=70 cost=80.5 expanded=119 W=2
+plan: UURLUURRRRUUUULLRRUUUULLRRDDRRDDRRRRRRDDDDDDRRDDRRLLUUUWWUUUUURRRRUUUU
+#####################
+#..F<^....#........C#
+#.###^###.#.###.###^#
+#....^>X.....X.....F#
+#.###^#v#####.#.###^#
+#..R<^#v>>R>>>#^>R>>#
+#####^#.HHHHHv#^#####
+P....^#.HHHHHv#^....P
+#####^#.HHHHHv#^#####
+#^>>>A#......v#D....#
+#^###~#.#####v#^###.#
+#^F~~~.......v>>~...#
+#^###.###.#.###v###.#
+#S........#....v>F..#
+#####################
+
+[A*] steps=70 cost=80.5 expanded=2089 W=2
+plan: UURLUURRRRUUUULLRRUUUULLRRDDRRDDRRRRRRDDDDDDRRDDRRLLUUUWWUUUUURRRRUUUU
+#####################
+#..F<^....#........C#
+#.###^###.#.###.###^#
+#....^>X.....X.....F#
+#.###^#v#####.#.###^#
+#..R<^#v>>R>>>#^>R>>#
+#####^#.HHHHHv#^#####
+P....^#.HHHHHv#^....P
+#####^#.HHHHHv#^#####
+#^>>>A#......v#D....#
+#^###~#.#####v#^###.#
+#^F~~~.......v>>~...#
+#^###.###.#.###v###.#
+#S........#....v>F..#
+#####################

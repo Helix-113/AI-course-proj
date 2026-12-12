@@ -1,0 +1,11 @@
+start==goal  bfs     -> []  expanded = 0
+start==goal  dfs     -> []  expanded = 0
+start==goal  ucs     -> []  expanded = 0
+start==goal  greedy  -> []  expanded = 0
+start==goal  astar   -> []  expanded = 0
+heuristic(goal) = 0.0
+node limit propagates cleanly from bfs
+node limit propagates cleanly from dfs
+node limit propagates cleanly from ucs
+node limit propagates cleanly from astar
+determinism: A* and DFS plans identical across repeated runs on all 10 maps

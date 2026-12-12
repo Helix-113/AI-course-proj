@@ -1,0 +1,8 @@
+portal tiles: [(0, 7), (20, 7)]
+  d(D->fruit0): with portals 17.5  without portals 21.0
+  d(pellet2->fruit2): with portals 24.5  without portals 28.0
+  d(pellet3->fruit0): with portals 23.5  without portals 27.0
+  d(fruit0->D): with portals 16.5  without portals 20.0
+  d(fruit0->pellet3): with portals 22.5  without portals 26.0
+  d(fruit2->pellet2): with portals 23.5  without portals 27.0
+pairs whose static distance is shortened by portals: 6 of 90

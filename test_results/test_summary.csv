@@ -1,0 +1,51 @@
+map,algorithm,success,path_length,total_cost,expanded,repeated_expansions,runtime_ms,message,independent_validator
+warmup,BFS,True,8,8.0,18,0,0.4,Solved,OK
+warmup,DFS,True,14,14.0,14,0,0.3,Solved,OK
+warmup,UCS,True,8,8.0,21,0,0.4,Solved,OK
+warmup,Greedy,True,8,8.0,8,0,0.5,Solved,OK
+warmup,A*,True,8,8.0,8,0,0.6,Solved,OK
+room,BFS,True,10,10.0,58,0,1.5,Solved,OK
+room,DFS,True,44,44.0,44,0,1.2,Solved,OK
+room,UCS,True,10,10.0,66,0,1.7,Solved,OK
+room,Greedy,True,10,10.0,10,0,1.7,Solved,OK
+room,A*,True,10,10.0,10,0,0.8,Solved,OK
+costs,BFS,True,9,25.0,22,0,0.4,Solved,OK
+costs,DFS,True,9,25.0,9,0,0.2,Solved,OK
+costs,UCS,True,15,15.0,32,0,0.7,Solved,OK
+costs,Greedy,True,15,15.0,15,0,0.6,Solved,OK
+costs,A*,True,15,15.0,15,0,0.6,Solved,OK
+heuristic,BFS,True,16,36.0,149,0,3.5,Solved,OK
+heuristic,DFS,True,92,172.0,92,0,2.4,Solved,OK
+heuristic,UCS,True,18,18.0,167,0,5.0,Solved,OK
+heuristic,Greedy,True,16,36.0,16,0,1.8,Solved,OK
+heuristic,A*,True,18,18.0,18,0,2.3,Solved,OK
+patrol,BFS,True,19,19.0,116,0,3.5,Solved,OK
+patrol,DFS,True,19,19.0,19,0,0.5,Solved,OK
+patrol,UCS,True,19,19.0,123,0,2.8,Solved,OK
+patrol,Greedy,True,19,19.0,41,0,1.9,Solved,OK
+patrol,A*,True,19,19.0,69,0,1.6,Solved,OK
+fruits,BFS,True,19,23.0,172,0,6.4,Solved,OK
+fruits,DFS,True,45,50.0,45,0,2.1,Solved,OK
+fruits,UCS,True,19,23.0,188,0,4.8,Solved,OK
+fruits,Greedy,True,19,23.0,23,0,2.1,Solved,OK
+fruits,A*,True,19,23.0,41,0,3.0,Solved,OK
+poison,BFS,True,13,25.0,68,0,1.4,Solved,OK
+poison,DFS,True,13,25.0,13,0,0.3,Solved,OK
+poison,UCS,True,15,23.0,80,0,1.8,Solved,OK
+poison,Greedy,True,13,25.0,13,0,0.8,Solved,OK
+poison,A*,True,15,23.0,35,0,1.7,Solved,OK
+discount,BFS,True,14,14.0,208,0,3.7,Solved,OK
+discount,DFS,True,40,58.5,59,0,1.2,Solved,OK
+discount,UCS,True,14,14.0,176,0,4.0,Solved,OK
+discount,Greedy,True,14,14.0,14,0,0.8,Solved,OK
+discount,A*,True,14,14.0,18,0,0.9,Solved,OK
+nosol,BFS,False,0,0.0,68,0,1.3,No plan found,
+nosol,DFS,False,0,0.0,68,0,1.3,No plan found,
+nosol,UCS,False,0,0.0,68,0,1.6,No plan found,
+nosol,Greedy,False,0,0.0,68,0,1.8,No plan found,
+nosol,A*,False,0,0.0,68,0,2.0,No plan found,
+classic,BFS,True,68,94.5,161079,0,3678.3,Solved,OK
+classic,DFS,True,3270,4294.5,4038,0,96.7,Solved,OK
+classic,UCS,True,70,80.5,152892,0,3562.5,Solved,OK
+classic,Greedy,True,70,80.5,119,0,9.9,Solved,OK
+classic,A*,True,70,80.5,2089,0,62.2,Solved,OK

@@ -1,0 +1,11 @@
+== poison map: poisoned actions per algorithm (action taken while poison>0)
+UCS     steps=15  cost=23.0  poisoned_actions=4 X_tiles_entered=2 antidote_entered=1 plan=RRRRRRRRDURRRRR
+A*      steps=15  cost=23.0  poisoned_actions=4 X_tiles_entered=2 antidote_entered=1 plan=RRRRRRRRDURRRRR
+Greedy  steps=13  cost=25.0  poisoned_actions=6 X_tiles_entered=2 antidote_entered=0 plan=RRRRRRRRRRRRR
+BFS     steps=13  cost=25.0  poisoned_actions=6 X_tiles_entered=2 antidote_entered=0 plan=RRRRRRRRRRRRR
+DFS     steps=13  cost=25.0  poisoned_actions=6 X_tiles_entered=2 antidote_entered=0 plan=RRRRRRRRRRRRR
+
+== classic A* with D: state at each Wait
+step 56: W taken at (15, 10), discount_remaining before action = 0, poison = 0
+step 57: W taken at (15, 10), discount_remaining before action = 0, poison = 0
+discount collected (state index) = 58 at (15, 9)

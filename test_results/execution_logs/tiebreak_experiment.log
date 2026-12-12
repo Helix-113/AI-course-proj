@@ -1,0 +1,6 @@
+tie-break key            total expanded   per map ['warmup', 'room', 'costs', 'heuristic', 'patrol', 'fruits', 'poison', 'discount', 'nosol', 'classic']
+(f,h,counter)  [used]              2371   [8, 10, 15, 18, 69, 41, 35, 18, 68, 2089]
+(f,h,-counter)                     2375   [8, 10, 15, 18, 70, 41, 36, 18, 68, 2091]
+(f,-g,counter)                     2371   [8, 10, 15, 18, 69, 41, 35, 18, 68, 2089]
+(f,counter) FIFO                   2690   [12, 22, 15, 27, 74, 44, 39, 18, 68, 2371]
+(f,-counter) LIFO                  2396   [8, 10, 15, 18, 74, 42, 39, 18, 68, 2104]

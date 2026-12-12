@@ -1,0 +1,25 @@
+map       visited key                                 result                       cost  expanded
+warmup    full state (correct)                        valid plan                    8.0        18
+warmup    (x,y) only                                  None (WRONG: a plan exists)               17
+warmup    (x,y,t) no masks                            None (WRONG: a plan exists)               17
+warmup    (x,y,pellets,fruits,t) no poison/discount   valid plan                    8.0        18
+patrol    full state (correct)                        valid plan                   19.0       116
+patrol    (x,y) only                                  None (WRONG: a plan exists)               10
+patrol    (x,y,t) no masks                            valid plan                   19.0       116
+patrol    (x,y,pellets,fruits,t) no poison/discount   valid plan                   19.0       116
+fruits    full state (correct)                        valid plan                   23.0       172
+fruits    (x,y) only                                  None (WRONG: a plan exists)               24
+fruits    (x,y,t) no masks                            None (WRONG: a plan exists)               24
+fruits    (x,y,pellets,fruits,t) no poison/discount   valid plan                   23.0       172
+poison    full state (correct)                        valid plan                   25.0        68
+poison    (x,y) only                                  valid plan                   25.0        25
+poison    (x,y,t) no masks                            valid plan                   25.0        25
+poison    (x,y,pellets,fruits,t) no poison/discount   valid plan                   25.0        38
+discount  full state (correct)                        valid plan                   14.0       208
+discount  (x,y) only                                  None (WRONG: a plan exists)               21
+discount  (x,y,t) no masks                            None (WRONG: a plan exists)               21
+discount  (x,y,pellets,fruits,t) no poison/discount   valid plan                   14.0        47
+classic   full state (correct)                        valid plan                   94.5    161079
+classic   (x,y) only                                  None (WRONG: a plan exists)              151
+classic   (x,y,t) no masks                            None (WRONG: a plan exists)             1208
+classic   (x,y,pellets,fruits,t) no poison/discount   valid plan                   94.5     52892

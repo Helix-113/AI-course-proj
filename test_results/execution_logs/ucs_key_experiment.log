@@ -1,0 +1,13 @@
+map       closed-set key                     cost  optimal  verdict
+poison    full state (correct)               23.0     23.0  optimal
+poison    drop poison+discount fields        25.0     23.0  SUBOPTIMAL (+2.0)
+poison    drop poison only                   25.0     23.0  SUBOPTIMAL (+2.0)
+poison    drop discount fields only          23.0     23.0  optimal
+discount  full state (correct)               14.0     14.0  optimal
+discount  drop poison+discount fields        14.0     14.0  optimal
+discount  drop poison only                   14.0     14.0  optimal
+discount  drop discount fields only          14.0     14.0  optimal
+classic   full state (correct)               80.5     80.5  optimal
+classic   drop poison+discount fields        80.5     80.5  optimal
+classic   drop poison only                   80.5     80.5  optimal
+classic   drop discount fields only          80.5     80.5  optimal

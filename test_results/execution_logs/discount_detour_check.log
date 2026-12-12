@@ -1,0 +1,14 @@
+== discount: D tile at (7, 1)
+  A* with D   : cost 14.0, steps 14, D collected at step 12 (of 14), plan DDRRRRRRRLUURR
+  A* without D: cost 15.0, steps 14, plan DDRRRRRRRLUURR
+  same sequence of cells? True   same action string? True
+  saving from D: 1.0
+  extra steps with D vs without: 0
+  discounted actions actually taken: 2 of 5
+== classic: D tile at (15, 9)
+  A* with D   : cost 80.5, steps 70, D collected at step 58 (of 70), plan UURLUURRRRUUUULLRRUUUULLRRDDRRDDRRRRRRDDDDDDRRDDRRLLUUUWWUUUUURRRRUUUU
+  A* without D: cost 83.0, steps 70, plan UURLUURRRRUUUULLRRUUUULLRRDDRRDDRRRRRRDDDDDDRRDDRRLLUUUUUDUUUURRRRUUUU
+  same sequence of cells? False   same action string? False
+  saving from D: 2.5
+  extra steps with D vs without: 0
+  discounted actions actually taken: 5 of 5

@@ -1,0 +1,19 @@
+classic with W   : A* (80.5, 70, 2)
+classic without W: A* (80.5, 70, 0)
+patrol  with W   : A* (19.0, 19, 0, 'RRRRRRRRLLLUDRRRRRR', True)
+patrol  without W: A* (19.0, 19, 0, 'RRRRRRRRLLLUDRRRRRR', True)
+shaft ghost offset 0
+    withW ucs (7.0, 7, 1, 'RRWRRRR', True)
+    withW astar (7.0, 7, 1, 'RRWRRRR', True)
+    noW   ucs None
+    noW   astar None
+shaft ghost offset 1
+    withW ucs (6.0, 6, 0, 'RRRRRR', True)
+    withW astar (6.0, 6, 0, 'RRRRRR', True)
+    noW   ucs (6.0, 6, 0, 'RRRRRR', True)
+    noW   astar (6.0, 6, 0, 'RRRRRR', True)
+shaft ghost offset 2
+    withW ucs (7.0, 7, 1, 'RRWRRRR', True)
+    withW astar (7.0, 7, 1, 'RRWRRRR', True)
+    noW   ucs None
+    noW   astar None

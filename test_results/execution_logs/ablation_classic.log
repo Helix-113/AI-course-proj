@@ -1,0 +1,10 @@
+variant                             UCS exp  A* exp   A*/UCS  UCS cost  A* cost  h(start)
+classic (all mechanisms)             152892    2089   0.0137      80.5     80.5      64.5  
+no ghosts                             22579     301   0.0133      78.5     78.5      64.5  
+no poison (X->.)                     112541     643   0.0057      70.5     70.5      64.5  
+no antidote+poison (X,A->.)          112541     643   0.0057      70.5     70.5      64.5  
+no discount (D->.)                    87251    1236   0.0142      83.0     83.0      71.0  
+no slow tiles (~->.)                 161448    1354   0.0084      78.5     78.5      66.5  
+no portals (P->.)                    138600    2074   0.0150      80.5     80.5      64.5  
+no ghosts/poison/discount              8231      68   0.0083      71.0     71.0      71.0  
+bare (also no slow, no portals)        8304      66   0.0079      69.0     69.0      69.0  

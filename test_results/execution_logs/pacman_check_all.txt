@@ -1,0 +1,80 @@
+
+== Warm-up (warmup) ==  Tiny open maze, no ghosts. Plan format, goal test, basic search.
+Algo    Result                   Steps    Cost  Expanded       ms
+BFS     Solved                       8     8.0        18        1
+DFS     Solved                      14    14.0        14        1
+UCS     Solved                       8     8.0        21        1
+Greedy  Solved                       8     8.0         8        1
+A*      Solved                       8     8.0         8        1
+
+== Open Room (room) ==  Wide open room full of loops. Needs a visited set (graph search).
+Algo    Result                   Steps    Cost  Expanded       ms
+BFS     Solved                      10    10.0        58        2
+DFS     Solved                      44    44.0        44        2
+UCS     Solved                      10    10.0        66        2
+Greedy  Solved                      10    10.0        10        1
+A*      Solved                      10    10.0        10        1
+
+== Slow Zones (costs) ==  The short way crosses slow tiles (cost 5). Fewest steps is not cheapest.
+Algo    Result                   Steps    Cost  Expanded       ms
+BFS     Solved                       9    25.0        22        1
+DFS     Solved                       9    25.0         9        0
+UCS     Solved                      15    15.0        32        1
+Greedy  Solved                      15    15.0        15        1
+A*      Solved                      15    15.0        15        1
+
+== Heuristic Power (heuristic) ==  Big room with a slow lake. A* should expand far fewer nodes than UCS.
+Algo    Result                   Steps    Cost  Expanded       ms
+BFS     Solved                      16    36.0       149        5
+DFS     Solved                      92   172.0        92        3
+UCS     Solved                      18    18.0       167        5
+Greedy  Solved                      16    36.0        16        2
+A*      Solved                      18    18.0        18        2
+
+== Hide in the Alcove (patrol) ==  A ghost sweeps the corridor. Pac-Man must dodge into the alcove and wait.
+Algo    Result                   Steps    Cost  Expanded       ms
+BFS     Solved                      19    19.0       116        2
+DFS     Solved                      19    19.0        19        1
+UCS     Solved                      19    19.0       123        3
+Greedy  Solved                      19    19.0        41        1
+A*      Solved                      19    19.0        69        2
+
+== Fruit Order (fruits) ==  Fruits only count after enough pellets. Cells must be revisited later.
+Algo    Result                   Steps    Cost  Expanded       ms
+BFS     Solved                      19    23.0       172        5
+DFS     Solved                      45    50.0        45        1
+UCS     Solved                      19    23.0       188        6
+Greedy  Solved                      19    23.0        23        2
+A*      Solved                      19    23.0        41        2
+
+== Poison Swamp (poison) ==  Poison tiles (X) make the next 5 actions cost +2. The antidote (A) cures. Pay, cure or detour?
+Algo    Result                   Steps    Cost  Expanded       ms
+BFS     Solved                      13    25.0        68        2
+DFS     Solved                      13    25.0        13        0
+UCS     Solved                      15    23.0        80        2
+Greedy  Solved                      13    25.0        13        1
+A*      Solved                      15    23.0        35        2
+
+== Discount Effects (discount) ==  A one-time 50% discount lasts five actions, including waits. Poison is a separate surcharge.
+Algo    Result                   Steps    Cost  Expanded       ms
+BFS     Solved                      14    14.0       208        5
+DFS     Solved                      40    58.5        59        2
+UCS     Solved                      14    14.0       176        5
+Greedy  Solved                      14    14.0        14        1
+A*      Solved                      14    14.0        18        1
+
+== Impossible (nosol) ==  The fruit needs 3 pellets but only 2 exist. Return None, do not loop.
+Algo    Result                   Steps    Cost  Expanded       ms
+BFS     No plan found                0     0.0        68        2
+DFS     No plan found                0     0.0        68        2
+UCS     No plan found                0     0.0        68        2
+Greedy  No plan found                0     0.0        68        3
+A*      No plan found                0     0.0        68        3
+
+== Classic Maze (classic) ==  Everything at once: ghosts, portals, slow zones, poison, pellets, fruits.
+Algo    Result                   Steps    Cost  Expanded       ms
+BFS     Solved                      68    94.5    161079     2649
+DFS     Solved                    3270  4294.5      4038       76
+UCS     Solved                      70    80.5    152892     3536
+Greedy  Solved                      70    80.5       119        7
+A*      Solved                      70    80.5      2089       51
