@@ -1,0 +1,8 @@
+map     : Evil
+run     : AC
+options : Unary Checker + Arc Consistency + MRV + Degree Heuristic + LCV
+status  : Solved!
+seconds : 38.41
+
+--- terminal output ---
+nodes=10436, backtracks=10355, arc_checks=33629078, domain_values_removed=82794

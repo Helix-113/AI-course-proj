@@ -1,0 +1,8 @@
+map     : Evil
+run     : MC
+options : Local Search, var=random, tie=random, random_walk=0.2, max_steps=10000, seed=0
+status  : Unsolvable
+seconds : 2.53
+
+--- terminal output ---
+Candidate solution found in 10000 steps.

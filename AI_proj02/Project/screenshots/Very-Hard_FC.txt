@@ -1,0 +1,8 @@
+map     : Very Hard
+run     : FC
+options : Unary Checker + Forward Checking + MRV + Degree Heuristic + LCV
+status  : Solved!
+seconds : 0.02
+
+--- terminal output ---
+nodes=90, backtracks=9, arc_checks=0, domain_values_removed=689

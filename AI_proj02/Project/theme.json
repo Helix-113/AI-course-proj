@@ -1,0 +1,94 @@
+{
+    "defaults": {
+        "colours": {
+            "normal_bg": "#1F2937",
+            "hovered_bg": "#374151",
+            "disabled_bg": "#1B2432",
+            "selected_bg": "#3730A3",
+            "dark_bg": "#111827",
+
+            "normal_text": "#E5E7EB",
+            "hovered_text": "#FFFFFF",
+            "selected_text": "#FFFFFF",
+            "disabled_text": "#6B7280",
+
+            "normal_border": "#374151",
+            "hovered_border": "#818CF8",
+            "selected_border": "#818CF8",
+            "disabled_border": "#273244",
+            "active_border": "#818CF8"
+        }
+    },
+
+    "button": {
+        "colours": {
+            "normal_bg": "#3730A3",
+            "hovered_bg": "#4F46E5",
+            "selected_bg": "#4338CA",
+            "disabled_bg": "#293449",
+            "normal_text": "#FFFFFF",
+            "hovered_text": "#FFFFFF",
+            "disabled_text": "#9CA3AF",
+            "normal_border": "#6366F1",
+            "hovered_border": "#A5B4FC"
+        },
+        "misc": {
+            "shape": "rounded_rectangle",
+            "shape_corner_radius": "10",
+            "border_width": "1",
+            "shadow_width": "2"
+        }
+    },
+
+    "selection_list": {
+        "colours": {
+            "dark_bg": "#1F2937",
+            "normal_border": "#374151"
+        },
+        "misc": {
+            "shape": "rounded_rectangle",
+            "shape_corner_radius": "8",
+            "border_width": "1",
+            "shadow_width": "1",
+            "list_item_height": "28"
+        }
+    },
+
+    "selection_list.@selection_list_item": {
+        "colours": {
+            "normal_bg": "#273449",
+            "hovered_bg": "#3B4263",
+            "selected_bg": "#6366F1",
+            "active_bg": "#4F46E5",
+
+            "normal_text": "#CBD5E1",
+            "hovered_text": "#FFFFFF",
+            "selected_text": "#FFFFFF",
+            "active_text": "#FFFFFF",
+
+            "normal_border": "#374151",
+            "hovered_border": "#818CF8",
+            "selected_border": "#A5B4FC",
+            "active_border": "#A5B4FC"
+        },
+        "misc": {
+            "shape": "rounded_rectangle",
+            "shape_corner_radius": "6",
+            "border_width": "1"
+        }
+    },
+
+    "window": {
+        "colours": {
+            "normal_bg": "#1F2937",
+            "dark_bg": "#111827",
+            "normal_border": "#4B5563",
+            "normal_text": "#F9FAFB"
+        },
+        "misc": {
+            "shape": "rounded_rectangle",
+            "shape_corner_radius": "12",
+            "title_bar_height": "28"
+        }
+    }
+}

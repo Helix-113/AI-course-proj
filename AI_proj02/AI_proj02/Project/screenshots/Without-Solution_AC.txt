@@ -1,0 +1,8 @@
+map     : Without Solution
+run     : AC
+options : Unary Checker + Arc Consistency + MRV + Degree Heuristic + LCV
+status  : Unsolvable
+seconds : 15.45
+
+--- terminal output ---
+nodes=4206, backtracks=4206, arc_checks=13871216, domain_values_removed=36970

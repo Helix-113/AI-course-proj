@@ -1,0 +1,8 @@
+map     : Easy
+run     : MC
+options : Local Search, var=random, tie=random, random_walk=0.2, max_steps=10000, seed=0
+status  : Solved!
+seconds : 1.76
+
+--- terminal output ---
+Candidate solution found in 8866 steps.

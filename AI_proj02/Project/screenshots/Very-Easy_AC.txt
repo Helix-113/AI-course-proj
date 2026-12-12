@@ -1,0 +1,8 @@
+map     : Very Easy
+run     : AC
+options : Unary Checker + Arc Consistency + MRV + Degree Heuristic + LCV
+status  : Solved!
+seconds : 0.34
+
+--- terminal output ---
+nodes=81, backtracks=0, arc_checks=153285, domain_values_removed=648

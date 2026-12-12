@@ -1,0 +1,38 @@
+[
+ {
+  "layout": "Hard",
+  "var_sel": "random",
+  "runs": 5,
+  "steps": 10000.0,
+  "distinct_cells_second_half": 9.8,
+  "repeated_boards_second_half": 0.9999600000000001,
+  "distinct_boards_total": 205.4
+ },
+ {
+  "layout": "Hard",
+  "var_sel": "max_conflicts",
+  "runs": 5,
+  "steps": 10000.0,
+  "distinct_cells_second_half": 9.8,
+  "repeated_boards_second_half": 1.0,
+  "distinct_boards_total": 138.0
+ },
+ {
+  "layout": "Very Hard",
+  "var_sel": "random",
+  "runs": 5,
+  "steps": 10000.0,
+  "distinct_cells_second_half": 7.8,
+  "repeated_boards_second_half": 1.0,
+  "distinct_boards_total": 134.0
+ },
+ {
+  "layout": "Very Hard",
+  "var_sel": "max_conflicts",
+  "runs": 5,
+  "steps": 10000.0,
+  "distinct_cells_second_half": 3.6,
+  "repeated_boards_second_half": 1.0,
+  "distinct_boards_total": 85.6
+ }
+]

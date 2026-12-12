@@ -1,0 +1,9 @@
+Very Easy False True 224979 224899 10.0
+Easy False True 228724 228643 10.0
+Medium False True 221909 221828 10.0
+Hard False True 219636 219556 10.0
+Very Hard False True 220425 220344 10.0
+Extremely Hard False True 217884 217803 10.0
+Evil False True 219606 219526 10.0
+Peaceful False True 224489 224408 10.0
+Without Solution False True 223629 223548 10.0

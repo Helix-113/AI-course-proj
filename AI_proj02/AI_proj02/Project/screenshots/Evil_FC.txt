@@ -1,0 +1,8 @@
+map     : Evil
+run     : FC
+options : Unary Checker + Forward Checking + MRV + Degree Heuristic + LCV
+status  : Solved!
+seconds : 2.44
+
+--- terminal output ---
+nodes=21844, backtracks=21763, arc_checks=0, domain_values_removed=92473

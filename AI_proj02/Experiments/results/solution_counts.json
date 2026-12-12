@@ -1,0 +1,47 @@
+{
+ "Very Easy": {
+  "solutions": 1,
+  "exact": true,
+  "capped": false
+ },
+ "Easy": {
+  "solutions": 1,
+  "exact": true,
+  "capped": false
+ },
+ "Medium": {
+  "solutions": 1,
+  "exact": true,
+  "capped": false
+ },
+ "Hard": {
+  "solutions": 1,
+  "exact": true,
+  "capped": false
+ },
+ "Very Hard": {
+  "solutions": 1,
+  "exact": true,
+  "capped": false
+ },
+ "Extremely Hard": {
+  "solutions": 13298,
+  "exact": true,
+  "capped": false
+ },
+ "Evil": {
+  "solutions": 1,
+  "exact": true,
+  "capped": false
+ },
+ "Peaceful": {
+  "solutions": 1,
+  "exact": true,
+  "capped": false
+ },
+ "Without Solution": {
+  "solutions": 0,
+  "exact": true,
+  "capped": false
+ }
+}

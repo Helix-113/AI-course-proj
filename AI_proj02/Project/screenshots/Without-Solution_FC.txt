@@ -1,0 +1,8 @@
+map     : Without Solution
+run     : FC
+options : Unary Checker + Forward Checking + MRV + Degree Heuristic + LCV
+status  : Unsolvable
+seconds : 1.08
+
+--- terminal output ---
+nodes=9917, backtracks=9917, arc_checks=0, domain_values_removed=41241

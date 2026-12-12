@@ -1,0 +1,8 @@
+map     : Medium
+run     : FC
+options : Unary Checker + Forward Checking + MRV + Degree Heuristic + LCV
+status  : Solved!
+seconds : 0.09
+
+--- terminal output ---
+nodes=726, backtracks=645, arc_checks=0, domain_values_removed=3123

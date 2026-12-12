@@ -1,0 +1,90 @@
+Very Easy / initial: Ready  ( s)
+Very Easy / FC: Solved!  (0.02 s)
+    options: Unary Checker + Forward Checking + MRV + Degree Heuristic + LCV
+    nodes=81, backtracks=0, arc_checks=0, domain_values_removed=648
+Very Easy / AC: Solved!  (0.34 s)
+    options: Unary Checker + Arc Consistency + MRV + Degree Heuristic + LCV
+    nodes=81, backtracks=0, arc_checks=153285, domain_values_removed=648
+Very Easy / MC: Solved!  (0.74 s)
+    options: Local Search, var=random, tie=random, random_walk=0.2, max_steps=10000, seed=0
+    Candidate solution found in 3459 steps.
+Easy / initial: Ready  ( s)
+Easy / FC: Solved!  (0.02 s)
+    options: Unary Checker + Forward Checking + MRV + Degree Heuristic + LCV
+    nodes=81, backtracks=0, arc_checks=0, domain_values_removed=648
+Easy / AC: Solved!  (0.34 s)
+    options: Unary Checker + Arc Consistency + MRV + Degree Heuristic + LCV
+    nodes=81, backtracks=0, arc_checks=153186, domain_values_removed=648
+Easy / MC: Solved!  (1.76 s)
+    options: Local Search, var=random, tie=random, random_walk=0.2, max_steps=10000, seed=0
+    Candidate solution found in 8866 steps.
+Medium / initial: Ready  ( s)
+Medium / FC: Solved!  (0.09 s)
+    options: Unary Checker + Forward Checking + MRV + Degree Heuristic + LCV
+    nodes=726, backtracks=645, arc_checks=0, domain_values_removed=3123
+Medium / AC: Solved!  (1.01 s)
+    options: Unary Checker + Arc Consistency + MRV + Degree Heuristic + LCV
+    nodes=231, backtracks=150, arc_checks=858776, domain_values_removed=3013
+Medium / MC: Unsolvable  (2.31 s)
+    options: Local Search, var=random, tie=random, random_walk=0.2, max_steps=10000, seed=0
+    Candidate solution found in 10000 steps.
+Hard / initial: Ready  ( s)
+Hard / FC: Solved!  (0.52 s)
+    options: Unary Checker + Forward Checking + MRV + Degree Heuristic + LCV
+    nodes=4262, backtracks=4181, arc_checks=0, domain_values_removed=19246
+Hard / AC: Solved!  (6.09 s)
+    options: Unary Checker + Arc Consistency + MRV + Degree Heuristic + LCV
+    nodes=1481, backtracks=1400, arc_checks=5499027, domain_values_removed=18646
+Hard / MC: Unsolvable  (2.41 s)
+    options: Local Search, var=random, tie=random, random_walk=0.2, max_steps=10000, seed=0
+    Candidate solution found in 10000 steps.
+Very Hard / initial: Ready  ( s)
+Very Hard / FC: Solved!  (0.02 s)
+    options: Unary Checker + Forward Checking + MRV + Degree Heuristic + LCV
+    nodes=90, backtracks=9, arc_checks=0, domain_values_removed=689
+Very Hard / AC: Solved!  (0.38 s)
+    options: Unary Checker + Arc Consistency + MRV + Degree Heuristic + LCV
+    nodes=82, backtracks=1, arc_checks=257031, domain_values_removed=689
+Very Hard / MC: Unsolvable  (2.19 s)
+    options: Local Search, var=random, tie=random, random_walk=0.2, max_steps=10000, seed=0
+    Candidate solution found in 10000 steps.
+Extremely Hard / initial: Ready  ( s)
+Extremely Hard / FC: Solved!  (0.02 s)
+    options: Unary Checker + Forward Checking + MRV + Degree Heuristic + LCV
+    nodes=81, backtracks=0, arc_checks=0, domain_values_removed=629
+Extremely Hard / AC: Solved!  (0.40 s)
+    options: Unary Checker + Arc Consistency + MRV + Degree Heuristic + LCV
+    nodes=81, backtracks=0, arc_checks=351088, domain_values_removed=629
+Extremely Hard / MC: Solved!  (1.03 s)
+    options: Local Search, var=random, tie=random, random_walk=0.2, max_steps=10000, seed=0
+    Candidate solution found in 4432 steps.
+Evil / initial: Ready  ( s)
+Evil / FC: Solved!  (2.44 s)
+    options: Unary Checker + Forward Checking + MRV + Degree Heuristic + LCV
+    nodes=21844, backtracks=21763, arc_checks=0, domain_values_removed=92473
+Evil / AC: Solved!  (38.41 s)
+    options: Unary Checker + Arc Consistency + MRV + Degree Heuristic + LCV
+    nodes=10436, backtracks=10355, arc_checks=33629078, domain_values_removed=82794
+Evil / MC: Unsolvable  (2.53 s)
+    options: Local Search, var=random, tie=random, random_walk=0.2, max_steps=10000, seed=0
+    Candidate solution found in 10000 steps.
+Peaceful / initial: Ready  ( s)
+Peaceful / FC: Solved!  (0.01 s)
+    options: Unary Checker + Forward Checking + MRV + Degree Heuristic + LCV
+    nodes=81, backtracks=0, arc_checks=0, domain_values_removed=648
+Peaceful / AC: Solved!  (0.31 s)
+    options: Unary Checker + Arc Consistency + MRV + Degree Heuristic + LCV
+    nodes=81, backtracks=0, arc_checks=131786, domain_values_removed=648
+Peaceful / MC: Solved!  (0.00 s)
+    options: Local Search, var=random, tie=random, random_walk=0.2, max_steps=10000, seed=0
+    Candidate solution found in 2 steps.
+Without Solution / initial: Ready  ( s)
+Without Solution / FC: Unsolvable  (1.08 s)
+    options: Unary Checker + Forward Checking + MRV + Degree Heuristic + LCV
+    nodes=9917, backtracks=9917, arc_checks=0, domain_values_removed=41241
+Without Solution / AC: Unsolvable  (15.45 s)
+    options: Unary Checker + Arc Consistency + MRV + Degree Heuristic + LCV
+    nodes=4206, backtracks=4206, arc_checks=13871216, domain_values_removed=36970
+Without Solution / MC: Unsolvable  (2.36 s)
+    options: Local Search, var=random, tie=random, random_walk=0.2, max_steps=10000, seed=0
+    Candidate solution found in 10000 steps.

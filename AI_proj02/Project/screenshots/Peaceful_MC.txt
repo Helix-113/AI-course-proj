@@ -1,0 +1,8 @@
+map     : Peaceful
+run     : MC
+options : Local Search, var=random, tie=random, random_walk=0.2, max_steps=10000, seed=0
+status  : Solved!
+seconds : 0.00
+
+--- terminal output ---
+Candidate solution found in 2 steps.
